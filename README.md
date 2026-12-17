@@ -16,15 +16,9 @@
 $ whoami
 Cloud Engineer @ Genese Solutions
 DevOps · Cloud Reliability · Infrastructure
-3+ years, 12+ enterprise clients, based in Dhaka, Bangladesh
-
-$ cat impact.txt
-MTTR      : -45%  centralized observability (Grafana, Loki)
-CI/CD     : -60%  self-hosted GitHub Actions runners on EC2
-AWS spend : -21%  cost-optimization engagement + WAFR reviews
 
 $ cat skills.txt
-cloud      : AWS (EKS · EC2 · VPC · RDS · S3 · IAM · Bedrock) · GCP
+cloud      : AWS · GCP
 containers : Docker · Kubernetes · Helm · ECS Fargate
 iac        : Terraform · Ansible · Argo CD (GitOps)
 ci/cd      : Jenkins · GitHub Actions
@@ -33,12 +27,7 @@ code       : Python · Bash · YAML
 
 $ cat community.txt
 AWS Community Builder (since 2024)
-AWS Cloud Instructor @ People N Tech, 250+ learners trained
-Speaker: AWS Community Day, AWS re:Invent Recap, 5+ universities
 
-$ cat now.txt
-Studying for AWS DevOps Engineer - Professional & Google Associate Cloud Engineer
-Open to roles in Europe / Singapore
 ```
 
 ## `>_ ./certifications`
